@@ -1,7 +1,5 @@
 # Creating a basic window
 
-If you want ready to go code, check out [BasicWindow example](https://github.com/Qzername/Simplicity/tree/main/Simplicity.NET/Examples/BasicWindow)
-
 If you're looking for ready-to-use code, check out the [BasicWindow example](https://github.com/Qzername/Simplicity/tree/main/Simplicity.NET/Examples/BasicWindow).
 
 You can create a window by first creating an instance of the Window class:
