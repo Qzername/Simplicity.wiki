@@ -68,4 +68,4 @@ As the name implies, this method closes the window.
 
 ***
 
-If you get "internal library error" please check if everything that library needs are in theirs place. That is basic shaders and three needed DLLs. Check Installation page for more information. Please note that in future versions this process will be easier.
+If you encounter an "internal library error," ensure that all required files for the library are in the correct locations. This includes the basic shaders and the three necessary DLLs. Refer to the Installation page for more information. Please note that this process will be simplified in future versions.
