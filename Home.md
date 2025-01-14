@@ -7,6 +7,7 @@ Welcome to the Simplicity documentation!
 1. Installation
 2. Create new window
 3. Basic Objects
+4. Drawing Drawables
 4. Camera
 5. Textures
 6. Model loading
