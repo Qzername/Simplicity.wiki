@@ -1,10 +1,10 @@
-Camera uses perspective view by default and for now there is no way in changing it.
+The camera uses a perspective view by default, and currently, there is no way to change it.
 
-Camera contains transform, which contains exact data about orientation and position object. Additionaly transform contains helpful tools, for example directions.
+The camera contains a transform, which holds precise data about the orientation and position of the object. Additionally, the transform provides helpful tools, such as direction vectors.
 
-You can as well change the FOV of the camera.
+You can also change the camera's field of view (FOV).
 
-You cannot create additional camera (yet) - window contains one and only one camera.
+It is not possible to create additional cameras (yet) – the window contains one and only one camera.
 
 ```cs
 Window window = new("Basic window with basic stuff");
