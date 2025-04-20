@@ -3,6 +3,8 @@ Welcome to the Simplicity documentation!
 > [!NOTE]
 > This project is still very much work in progress, therefore expect a lot of changes between versions, bugs and missing features
 
+This documentation was made for version 0.1v
+
 **If you are new, here is suggested way of reading:**
 1. Installation
 2. Create new window
