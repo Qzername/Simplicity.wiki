@@ -1,7 +1,7 @@
 > [!NOTE]
 > This page covers installation for C# only. I just wanted to note this because I may make more wrappers for more languages in the future. 
 
-As this is still in the early stages of development, I have not published a NuGet package. I intend to do this in the future when I feel the library is ready for it. For now, you’ll need to go through the process of manually adding the DLL to your project. It’s more annoying than difficult.
+As this is still in the early stages of development, I did not publish a NuGet package. I plan to do this in the future when the library is ready for it. For now, you’ll need to manually add the DLL to your project. It’s more annoying than difficult.
 
 1. Download DLLs from latest release
 2. Link Simplicity.NET to your project
